@@ -1,3 +1,4 @@
+
 import React from 'react';
 
 const PATHS = {
@@ -28,7 +29,13 @@ const PATHS = {
   user2: 'M12 14a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 21a8 8 0 0 1 16 0',
 };
 
-export default function Icon({ name, size = 20, className = '' }) {
+function Icon({ name, size = 20, className = '' }) {
+  let path = PATHS[name];
+
+  if (!path) {
+    path = PATHS.info;
+  }
+
   return (
     <svg
       className={`icon ${className}`}
@@ -42,7 +49,9 @@ export default function Icon({ name, size = 20, className = '' }) {
       strokeLinejoin="round"
       aria-hidden="true"
     >
-      <path d={PATHS[name] || PATHS.info} />
+      <path d={path} />
     </svg>
   );
 }
+
+export default Icon;
