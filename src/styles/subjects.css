@@ -1,0 +1,13 @@
+.subjects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 20px; }
+.subject-card { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px; border-top: 6px solid var(--c); transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column; }
+.subject-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.subject-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+.subject-dot { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: var(--c); color: #fff; }
+.subject-card h3 { font-size: 1.25rem; margin-bottom: 6px; }
+.subject-desc { color: var(--muted); font-size: 0.88rem; flex: 1; margin-bottom: 10px; }
+.subject-teacher { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: var(--purple); margin-bottom: 10px; }
+.subject-foot { display: flex; flex-wrap: wrap; gap: 6px 14px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 0.78rem; color: var(--muted); }
+.swatches { display: flex; gap: 10px; flex-wrap: wrap; }
+.swatch { width: 32px; height: 32px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1.5px var(--border); transition: transform 0.15s; }
+.swatch:hover { transform: scale(1.12); }
+.swatch.active { box-shadow: 0 0 0 3px var(--purple); }

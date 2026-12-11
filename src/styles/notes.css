@@ -1,0 +1,16 @@
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; padding: 7px 16px; border-radius: 999px; background: var(--white); border: 1.5px solid var(--border); font-size: 0.85rem; font-weight: 500; color: var(--purple); transition: all 0.2s; }
+.chip:hover { border-color: var(--lavender); }
+.chip.active { background: var(--purple); border-color: var(--purple); color: #fff; }
+.note-group { margin-bottom: 28px; }
+.group-title { display: flex; align-items: center; gap: 10px; font-size: 1.15rem; margin-bottom: 14px; }
+.group-title i { width: 12px; height: 12px; }
+.group-title span { color: var(--muted); font-family: 'Poppins', sans-serif; font-size: 0.85rem; font-weight: 400; }
+.notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.note-card { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; border-top: 5px solid var(--c); display: flex; flex-direction: column; gap: 10px; transition: transform 0.2s, box-shadow 0.2s; }
+.note-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.note-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.note-top h3 { font-size: 1.1rem; word-break: break-word; }
+.note-content { color: var(--text); font-size: 0.9rem; flex: 1; white-space: pre-wrap; word-break: break-word; display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+.note-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding-top: 10px; border-top: 1px solid var(--border); }
+.note-foot small { color: var(--muted); display: inline-flex; align-items: center; gap: 4px; font-size: 0.76rem; }
