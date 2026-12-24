@@ -1,75 +1,51 @@
-# StudyFlow 🎓
+# 📚 StudyFlow
 
-> **Organisez vos études, gérez vos tâches et gardez vos notes au même endroit.**
+**StudyFlow** est une application web conçue pour aider les étudiants à organiser leurs études, gérer leurs tâches et conserver leurs notes dans un seul espace.
 
-StudyFlow est une application web de productivité pour étudiants, réalisée avec **React.js (Create React App)**, **React Router DOM** et **Redux Toolkit**. Projet du module M204 « Développer en FrontEnd » (OFPPT – DEVOWFS).
+L'objectif est de simplifier l'organisation quotidienne et d'améliorer le suivi des activités scolaires.
 
-## Fonctionnalités
+## ✨ Fonctionnalités
 
-- **Authentification** (simulation locale) : Login (afficher/masquer le mot de passe, « Se souvenir de moi »), Register (validation, email unique), Mot de passe oublié (réinitialisation locale).
-- **Dashboard (page d'accueil)** : message de bienvenue, date, statistiques, tâches et notes récentes, progression, actions rapides.
-- **3 CRUD complets** : Matières, Tâches (recherche, filtres statut/priorité, tri par échéance, retards signalés, marquer comme terminée), Notes (recherche, organisation par matière).
-- **About / Manuel d'utilisation**.
-- **Routes publiques et protégées**, déconnexion, données séparées par utilisateur.
-- **Persistance LocalStorage** : utilisateurs, session, matières, tâches, notes.
-- **Design responsive** (sidebar repliable sur mobile).
+- **Dashboard :** Une vue globale des matières, des tâches et de la progression.
+- **Gestion des matières :** Ajouter des matières avec une description, un enseignant et une couleur personnalisée.
+- **Gestion des tâches :** Créer, modifier et suivre les tâches avec une date limite, une priorité et un statut.
+- **Gestion des notes :** Créer et organiser des notes en les associant aux matières.
+- **Suivi de progression :** Visualiser les tâches terminées, en attente et en retard.
 
-## Technologies
+## 🖥️ Aperçu de l'application
 
-HTML5 · CSS3 · JavaScript · React.js · React Router DOM · Redux Toolkit · React Redux · LocalStorage (aucun backend).
+### Dashboard
 
-## Installation et lancement
+Vue principale avec les statistiques et le suivi des tâches.
 
-Prérequis : [Node.js](https://nodejs.org) 16 ou plus récent.
+![Dashboard](docs/images/dashboard.png)
 
-```bash
-npm install
-npm start
-```
+### Gestion des matières
 
-L'application s'ouvre sur http://localhost:3000.
+Ajouter et organiser les matières avec des informations personnalisées.
 
-Autres commandes : `npm run build` (build de production), `npm run deploy` (publication GitHub Pages).
+![Gestion des matières](docs/images/matieres.png)
 
-## Structure du projet
+### Gestion des tâches
 
-```text
-studyflow/
-├── public/                 index.html, favicon
-└── src/
-    ├── app/store.js        store Redux (configureStore) + persistance LocalStorage
-    ├── features/           slices Redux : auth, subjects, tasks, notes
-    ├── components/         Sidebar, Navbar, Layout, Modal, StatCard, EmptyState...
-    ├── pages/              Login, Register, ForgotPassword, Dashboard, Subjects, Tasks, Notes, About
-    ├── routes/AppRoutes.jsx
-    ├── context/            notifications (toasts)
-    ├── utils/              storage.js, helpers.js
-    ├── styles/             CSS par page + global.css
-    ├── App.jsx
-    └── index.js
-```
+Créer et modifier les tâches, définir leurs priorités et leurs dates d'échéance.
 
-## Déploiement sur GitHub Pages
+![Gestion des tâches](docs/images/taches.png)
 
-1. Créez un dépôt GitHub (ex. `studyflow`) et envoyez le projet :
-   ```bash
-   git init
-   git add .
-   git commit -m "StudyFlow"
-   git branch -M main
-   git remote add origin https://github.com/VOTRE-NOM/studyflow.git
-   git push -u origin main
-   ```
-2. Publiez :
-   ```bash
-   npm run deploy
-   ```
-   (utilise le paquet `gh-pages` : build puis envoi du dossier `build` sur la branche `gh-pages`).
-3. Sur GitHub : **Settings → Pages → Source : branche `gh-pages` / racine**.
-4. Le site sera disponible sur `https://VOTRE-NOM.github.io/studyflow/`.
+### Gestion des notes
 
-Le champ `"homepage": "."` de `package.json` rend les chemins relatifs : cela fonctionne quel que soit le nom du dépôt. L'application utilise **`HashRouter`** (URLs de type `/#/dashboard`), ce qui permet de **rafraîchir n'importe quelle page** sur GitHub Pages sans erreur 404.
+Créer des notes et les associer aux matières correspondantes.
 
-## Remarque de sécurité
+![Gestion des notes](docs/images/notes.png)
 
-L'authentification via LocalStorage est une **simulation pédagogique** : les mots de passe sont stockés côté navigateur et ne constituent pas une sécurité de niveau production.
+## 🛠️ Technologies utilisées
+
+- [À compléter selon les technologies réellement utilisées]
+
+## 🚀 Installation
+
+Les instructions d'installation seront ajoutées selon la configuration du projet.
+
+## 👩‍💻 Projet
+
+**StudyFlow** — Application web de gestion et d'organisation des études.
