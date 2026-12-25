@@ -2,7 +2,7 @@
   "name": "studyflow",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://github.com/benchatah-najoua/studyflow",
+  "homepage": ".",
   "dependencies": {
     "@reduxjs/toolkit": "^2.2.7",
     "react": "^18.3.1",
