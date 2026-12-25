@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/benchatah-najoua/studyflow/static/css/main.0dac2347.css",
+    "main.js": "/benchatah-najoua/studyflow/static/js/main.b98d28ac.js",
+    "index.html": "/benchatah-najoua/studyflow/index.html",
+    "main.0dac2347.css.map": "/benchatah-najoua/studyflow/static/css/main.0dac2347.css.map",
+    "main.b98d28ac.js.map": "/benchatah-najoua/studyflow/static/js/main.b98d28ac.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0dac2347.css",
+    "static/js/main.b98d28ac.js"
+  ]
+}
